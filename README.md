@@ -9,7 +9,19 @@ backend de microservicios en Spring Boot, autenticación JWT por roles y documen
 |---|---|
 | `frontend/` | Tienda en React + Bootstrap. Consume la API con `fetch`. Pruebas con Jasmine y Karma. |
 | `backend/` | 10 microservicios Spring Boot + API Gateway, cada uno con su base de datos MySQL. |
-| `docs/` | ERS (v3.0), documento de cobertura de pruebas (v3.0) y capturas usadas en ambos. |
+| `docs/` | Documentación de la entrega final y capturas de pantalla (ver la tabla siguiente). |
+
+## Documentación
+
+| Documento | Archivo |
+|---|---|
+| Especificación de Requisitos de Software (ERS) | [`docs/ERS-ClothesRecovery-V3.docx`](docs/ERS-ClothesRecovery-V3.docx) |
+| Manual de usuario | [`docs/Manual-de-usuario-ClothesRecovery.docx`](docs/Manual-de-usuario-ClothesRecovery.docx) |
+| Documento de cobertura de pruebas | [`docs/Cobertura-de-pruebas-ClothesRecovery.docx`](docs/Cobertura-de-pruebas-ClothesRecovery.docx) |
+| Documentación de APIs | [`docs/Documentacion-APIs-ClothesRecovery.docx`](docs/Documentacion-APIs-ClothesRecovery.docx) |
+| APIs e Integración | [`docs/APIs-e-Integracion-ClothesRecovery.docx`](docs/APIs-e-Integracion-ClothesRecovery.docx) |
+
+La documentación interactiva de cada microservicio está en Swagger: `http://localhost:<puerto>/swagger-ui.html`.
 
 ## Cómo ejecutarlo (Windows)
 
